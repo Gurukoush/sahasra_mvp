@@ -1,0 +1,22 @@
+:root {
+  /* Core ABC Hospital & STIF AI Brand Palette */
+  --color-deep-emerald: #063d3b;
+  --color-medical-teal: #0d9488;
+  --color-teal-glow: #2dd4bf;
+  --color-soft-mint: #ddf5ed;
+  --color-cloud-white: #f8fafc;
+  --color-midnight: #0f172a;
+  --color-obsidian-bg: #051114;
+  --color-surface-dark: #091d20;
+  --color-surface-card: rgba(9, 31, 33, 0.72);
+  --color-stif-orange: #f97316;
+
+  /* Typography */
+  --font-heading: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Borders & Glows */
+  --border-teal: rgba(45, 212, 191, 0.18);
+  --border-teal-strong: rgba(45, 212, 191, 0.42);
+  --glow-teal: 0 0 32px rgba(13, 148, 136, 0.28);
+}
